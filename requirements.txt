@@ -1,0 +1,9 @@
+Flask
+pandas
+numpy
+openpyxl
+plotly
+Werkzeug
+openai
+gunicorn
+# rebuild
